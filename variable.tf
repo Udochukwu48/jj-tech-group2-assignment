@@ -11,3 +11,4 @@ variable "aws_bucket2" {
     default = "my-tf-test-bucket-hhjhjh6789"
   
 }
+# this is the end of my variable configuration file.
